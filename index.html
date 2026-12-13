@@ -5,12 +5,12 @@
     <meta name="google-site-verification" content="9BF2FC0aGJb6cQtwiVIjpb30SHH6xqYO1MqiD_ohieA" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ADROOS | Suplementos Deportivos Colombia — Creatina, Proteínas, Ropa</title>
-<link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<link rel="shortcut icon" href="favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+<link rel="shortcut icon" href="favicon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
 <meta name="apple-mobile-web-app-title" content="ADROOS" />
-<link rel="manifest" href="site.webmanifest" />
+<link rel="manifest" href="favicon/site.webmanifest" />
 
 <!-- SEO básico -->
 <meta name="description" content="Tienda de suplementos deportivos originales en Colombia. Creatina, proteínas whey, vitaminas y ropa deportiva con asesoría médica gratuita. Envío nacional desde Manizales.">
@@ -1314,7 +1314,7 @@
             font-weight: 600;
             letter-spacing: 2px;
             padding: 10px 20px;
-            z-index: 300;
+            z-index: 200;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1937,7 +1937,7 @@
         <!-- Imagen -->
         <div class="modal-img-side">
             <div class="modal-badge-wrap" id="modal-badges"></div>
-            <img id="modal-img" src="" alt="">
+            <img id="modal-img" src="" alt="" loading="lazy" decoding="async">
             <div class="modal-thumbs" id="modal-thumbs"></div>
         </div>
 
@@ -2083,34 +2083,34 @@
         <p class="section-sub">Selecciona una categoría para explorar</p>
         <div class="categories-grid">
             <div class="cat-card" onclick="showCategory('creatinas')">
-                <img src="Logocreatina.jpg" alt="Creatinas">
+                <img src="Logocreatina.jpg" alt="Creatinas" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Creatinas</h3><div class="cat-dot"></div></div>
             </div>
             <div class="cat-card" onclick="showCategory('proteinas')">
-                <img src="logoproteina.jpg" alt="Proteínas">
+                <img src="logoproteina.jpg" alt="Proteínas" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Proteínas</h3><div class="cat-dot"></div></div>
             </div>
             <div class="cat-card" onclick="showCategory('salud')">
-                <img src="Logosalud.jpg" alt="Salud Natural">
+                <img src="Logosalud.jpg" alt="Salud Natural" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Salud Natural</h3><div class="cat-dot"></div></div>
             </div>
             <div class="cat-card" onclick="showCategory('ropa')">
-                <img src="Logoropa.jpg" alt="Ropa Deportiva">
+                <img src="Logoropa.jpg" alt="Ropa Deportiva" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Ropa Deportiva</h3><div class="cat-dot"></div></div>
             </div>
             <div class="cat-card" onclick="showCategory('accesorios')">
-                <img src="Logoaccesorios.jpg" alt="Accesorios">
+                <img src="Logoaccesorios.jpg" alt="Accesorios" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Accesorios</h3><div class="cat-dot"></div></div>
             </div>
             <div class="cat-card" onclick="showCategory('combos')">
-                <img src="Logocombos.jpg" alt="Combos Elite">
+                <img src="Logocombos.jpg" alt="Combos Elite" loading="lazy" decoding="async">
                 <div class="cat-label"><h3>Combos Elite</h3><div class="cat-dot"></div></div>
             </div>
         </div>
     </div>
 
     <!-- TAB BAR -->
-    <div id="cat-tab-bar" style="display:none; position:sticky; top:0; background:#fff; border-bottom:1px solid rgba(184,148,42,0.15); z-index:200; overflow-x:auto; scrollbar-width:none;">
+    <div id="cat-tab-bar" style="display:none; position:sticky; top:0; background:#fff; border-bottom:1px solid rgba(184,148,42,0.15); z-index:250; overflow-x:auto; scrollbar-width:none;">
         <div style="display:flex; min-width:max-content; padding:0 16px;">
             <button class="cat-tab-btn" onclick="switchTab('creatinas',this)">Creatinas</button>
             <button class="cat-tab-btn" onclick="switchTab('proteinas',this)">Proteínas</button>
@@ -2131,9 +2131,9 @@
             </div>
         </div>
         <div class="products-grid">
-            <div class="product-card" onclick="openModal(this)" data-name="ON Creatine 60 Serv" data-img="ON60.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/30114224388225062/573242606513" data-badge="hot" data-desc="La creatina monohidratada más pura del mercado. Optimum Nutrition garantiza 5g por servicio con Creapure®, la creatina de mayor pureza certificada en Alemania. Ideal para aumentar fuerza, potencia y volumen muscular. Sin sabor añadido para mezclar con lo que prefieras." data-tags="5g Creapure®,Sin azúcar,60 porciones,Fácil de mezclar">
+            <div class="product-card" onclick="openModal(this)" data-name="ON Creatine 60 Serv" data-img="Creatinas/ON60.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/30114224388225062/573242606513" data-badge="hot" data-desc="La creatina monohidratada más pura del mercado. Optimum Nutrition garantiza 5g por servicio con Creapure®, la creatina de mayor pureza certificada en Alemania. Ideal para aumentar fuerza, potencia y volumen muscular. Sin sabor añadido para mezclar con lo que prefieras." data-tags="5g Creapure®,Sin azúcar,60 porciones,Fácil de mezclar">
                 <div class="product-img-wrap">
-                    <img src="ON60.jpg" alt="ON Creatine 60 Serv">
+                    <img src="Creatinas/ON60.jpg" alt="ON Creatine 60 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2145,10 +2145,10 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="ON Creatine 120 Serv" data-img="ON120.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24573418475599253/573242606513" data-desc="Versión formato grande de la creatina ON con 120 porciones. El mejor precio por servicio del catálogo. Misma calidad Creapure® en presentación de mayor rendimiento para atletas comprometidos." data-tags="5g Creapure®,120 porciones,Mejor precio x serv,Sin sabor">
+            <div class="product-card" onclick="openModal(this)" data-name="ON Creatine 120 Serv" data-img="Creatinas/ON120.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24573418475599253/573242606513" data-desc="Versión formato grande de la creatina ON con 120 porciones. El mejor precio por servicio del catálogo. Misma calidad Creapure® en presentación de mayor rendimiento para atletas comprometidos." data-tags="5g Creapure®,120 porciones,Mejor precio x serv,Sin sabor">
                 <div class="product-img-wrap">
                     <span class="badge badge-hot">⭐ Más vendido</span>
-                    <img src="ON120.jpg" alt="ON Creatine 120 Serv">
+                    <img src="Creatinas/ON120.jpg" alt="ON Creatine 120 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2160,9 +2160,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="Healthy Sports 100 Serv" data-img="HS.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/10068590003226336/573242606513" data-desc="Creatina monohidratada con 100 porciones. Marca Healthy Sports de excelente relación calidad-precio. 5g de creatina pura por servicio. Recomendada para quienes inician su suplementación con creatina." data-tags="100 porciones,Excelente precio,5g por serv,Calidad certificada">
+            <div class="product-card" onclick="openModal(this)" data-name="Healthy Sports 100 Serv" data-img="Creatinas/HS.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/10068590003226336/573242606513" data-desc="Creatina monohidratada con 100 porciones. Marca Healthy Sports de excelente relación calidad-precio. 5g de creatina pura por servicio. Recomendada para quienes inician su suplementación con creatina." data-tags="100 porciones,Excelente precio,5g por serv,Calidad certificada">
                 <div class="product-img-wrap">
-                    <img src="HS.jpg" alt="Healthy Sports 100 Serv">
+                    <img src="Creatinas/HS.jpg" alt="Healthy Sports 100 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2174,9 +2174,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="Healthy Sports 50 Serv" data-img="HS80.jpg" data-cat="Creatinas" data-badge="sale" data-wa="https://wa.me/p/24408065855463940/573242606513" data-desc="Presentación de entrada de Healthy Sports con 50 porciones. Perfecta para probar y hacer tu primera carga de creatina. Precio accesible sin sacrificar calidad. Ideal para principiantes." data-tags="50 porciones,Ideal para iniciar,Precio accesible,Sin azúcar">
+            <div class="product-card" onclick="openModal(this)" data-name="Healthy Sports 50 Serv" data-img="Creatinas/HS80.jpg" data-cat="Creatinas" data-badge="sale" data-wa="https://wa.me/p/24408065855463940/573242606513" data-desc="Presentación de entrada de Healthy Sports con 50 porciones. Perfecta para probar y hacer tu primera carga de creatina. Precio accesible sin sacrificar calidad. Ideal para principiantes." data-tags="50 porciones,Ideal para iniciar,Precio accesible,Sin azúcar">
                 <div class="product-img-wrap">
-                    <img src="HS80.jpg" alt="Healthy Sports 50 Serv">
+                    <img src="Creatinas/HS80.jpg" alt="Healthy Sports 50 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2188,10 +2188,10 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="IMN 133 Serv" data-img="IMN133.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24400451672872301/573242606513" data-desc="Creatina IMN con la mayor cantidad de porciones del catálogo: 133 servicios. Excelente para atletas de alto rendimiento que consumen creatina de forma continua. Gran relación precio por porción." data-tags="133 porciones,Alto rendimiento,Precio/porción óptimo,Creatina pura">
+            <div class="product-card" onclick="openModal(this)" data-name="IMN 133 Serv" data-img="Creatinas/IMN133.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24400451672872301/573242606513" data-desc="Creatina IMN con la mayor cantidad de porciones del catálogo: 133 servicios. Excelente para atletas de alto rendimiento que consumen creatina de forma continua. Gran relación precio por porción." data-tags="133 porciones,Alto rendimiento,Precio/porción óptimo,Creatina pura">
                 <div class="product-img-wrap">
                         <span class="badge badge-sale">🔥 Oferta</span>
-                    <img src="IMN133.jpg" alt="IMN 133 Serv">
+                    <img src="Creatinas/IMN133.jpg" alt="IMN 133 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2203,9 +2203,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="IMN 50 Serv" data-img="IMN50.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24052428174393614/573242606513" data-desc="Versión compacta de la creatina IMN, con 50 porciones. Fácil de transportar y práctica para llevar al gym. Misma calidad IMN en un formato más accesible para empezar." data-tags="50 porciones,Fácil transporte,Creatina pura,Buen precio">
+            <div class="product-card" onclick="openModal(this)" data-name="IMN 50 Serv" data-img="Creatinas/IMN50.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24052428174393614/573242606513" data-desc="Versión compacta de la creatina IMN, con 50 porciones. Fácil de transportar y práctica para llevar al gym. Misma calidad IMN en un formato más accesible para empezar." data-tags="50 porciones,Fácil transporte,Creatina pura,Buen precio">
                 <div class="product-img-wrap">
-                    <img src="IMN50.jpg" alt="IMN 50 Serv">
+                    <img src="Creatinas/IMN50.jpg" alt="IMN 50 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2217,9 +2217,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="Iron Nutrition 100 Serv" data-img="IN80.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/30181896938122185/573242606513" data-desc="Creatina monohidratada de Iron Nutrition con 100 porciones. Marca reconocida en el mundo del fitness por su pureza y consistencia. 5g por servicio, sin aditivos innecesarios." data-tags="100 porciones,Iron Nutrition,Sin aditivos,5g Creatina">
+            <div class="product-card" onclick="openModal(this)" data-name="Iron Nutrition 100 Serv" data-img="Creatinas/IN80.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/30181896938122185/573242606513" data-desc="Creatina monohidratada de Iron Nutrition con 100 porciones. Marca reconocida en el mundo del fitness por su pureza y consistencia. 5g por servicio, sin aditivos innecesarios." data-tags="100 porciones,Iron Nutrition,Sin aditivos,5g Creatina">
                 <div class="product-img-wrap">
-                    <img src="IN80.jpg" alt="Iron Nutrition 100 Serv">
+                    <img src="Creatinas/IN80.jpg" alt="Iron Nutrition 100 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2231,9 +2231,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="Dymatize 88 Serv" data-img="Dimatize88.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24230499279887716/573242606513" data-desc="Creatina de Dymatize, una de las marcas más respetadas en suplementación deportiva. 88 porciones de creatina monohidratada ultra-micronizada para una absorción superior y mezcla perfecta." data-tags="88 porciones,Dymatize Premium,Micronizada,Absorción óptima">
+            <div class="product-card" onclick="openModal(this)" data-name="Dymatize 88 Serv" data-img="Creatinas/Dimatize88.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24230499279887716/573242606513" data-desc="Creatina de Dymatize, una de las marcas más respetadas en suplementación deportiva. 88 porciones de creatina monohidratada ultra-micronizada para una absorción superior y mezcla perfecta." data-tags="88 porciones,Dymatize Premium,Micronizada,Absorción óptima">
                 <div class="product-img-wrap">
-                    <img src="Dimatize88.jpg" alt="Dymatize 88 Serv">
+                    <img src="Creatinas/Dimatize88.jpg" alt="Dymatize 88 Serv" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2245,9 +2245,9 @@
                 </div>
             </div>
 
-            <div class="product-card" onclick="openModal(this)" data-name="Platinum MuscleTech" data-img="platinum.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24329943086611680/573242606513" data-desc="Platinum 100% Creatine de MuscleTech. Marca líder mundial en suplementación. Creatina ultrapura con 80 porciones. Fórmula avanzada que aumenta la fuerza y el rendimiento en entrenamientos de alta intensidad." data-tags="MuscleTech,Ultrapura,80 porciones,Alta intensidad">
+            <div class="product-card" onclick="openModal(this)" data-name="Platinum MuscleTech" data-img="Creatinas/platinum.jpg" data-cat="Creatinas" data-wa="https://wa.me/p/24329943086611680/573242606513" data-desc="Platinum 100% Creatine de MuscleTech. Marca líder mundial en suplementación. Creatina ultrapura con 80 porciones. Fórmula avanzada que aumenta la fuerza y el rendimiento en entrenamientos de alta intensidad." data-tags="MuscleTech,Ultrapura,80 porciones,Alta intensidad">
                 <div class="product-img-wrap">
-                    <img src="platinum.jpg" alt="Platinum MuscleTech">
+                    <img src="Creatinas/platinum.jpg" alt="Platinum MuscleTech" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2277,10 +2277,10 @@
         </div>
         <div class="products-grid">
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Classic 2 Lbs" data-img="Pbipro120.jpg" data-cat="Proteínas · Hipocalórica" data-badge="hot" data-wa="https://wa.me/p/30852624011002730/573242606513" data-desc="Proteína whey aislada Bi-Pro, la más vendida del catálogo. 25g de proteína pura por porción con mínimo contenido de carbohidratos y grasas. Ideal para definición y mantenimiento de masa muscular. Fácil digestión y excelente sabor." data-tags="25g proteína,Isolada,Baja en carbos,2 Lbs">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Classic 2 Lbs" data-img="Proteinas/Pbipro120.jpg" data-cat="Proteínas · Hipocalórica" data-badge="hot" data-wa="https://wa.me/p/30852624011002730/573242606513" data-desc="Proteína whey aislada Bi-Pro, la más vendida del catálogo. 25g de proteína pura por porción con mínimo contenido de carbohidratos y grasas. Ideal para definición y mantenimiento de masa muscular. Fácil digestión y excelente sabor." data-tags="25g proteína,Isolada,Baja en carbos,2 Lbs">
                 <div class="product-img-wrap">
                     <span class="badge badge-hot">⭐ Más vendido</span>
-                    <img src="Pbipro120.jpg" alt="Bi-Pro Classic 2 Lbs">
+                    <img src="Proteinas/Pbipro120.jpg" alt="Bi-Pro Classic 2 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2292,9 +2292,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Classic 3 Lbs" data-img="Pbipro130.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24328728220082582/573242606513" data-desc="Presentación de 3 Lbs de Bi-Pro Classic. Mayor rendimiento por compra para quienes ya conocen y confían en la marca. Misma fórmula isolada de alta pureza en formato más económico a largo plazo." data-tags="25g proteína,Isolada,3 Lbs,Mejor precio/kg">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Classic 3 Lbs" data-img="Proteinas/Pbipro130.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24328728220082582/573242606513" data-desc="Presentación de 3 Lbs de Bi-Pro Classic. Mayor rendimiento por compra para quienes ya conocen y confían en la marca. Misma fórmula isolada de alta pureza en formato más económico a largo plazo." data-tags="25g proteína,Isolada,3 Lbs,Mejor precio/kg">
                 <div class="product-img-wrap">
-                    <img src="Pbipro130.jpg" alt="Bi-Pro Classic 3 Lbs">
+                    <img src="Proteinas/Pbipro130.jpg" alt="Bi-Pro Classic 3 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2306,9 +2306,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Ripped" data-img="Pripped.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/9983544765026553/573242606513" data-desc="Fórmula especial de Bi-Pro diseñada para definición. Incluye L-Carnitina y CLA para potenciar la quema de grasa mientras preservas masa muscular. La elección inteligente para procesos de corte." data-tags="Con L-Carnitina,Con CLA,Definición,Quema grasa">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Bi-Pro Ripped" data-img="Proteinas/Pripped.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/9983544765026553/573242606513" data-desc="Fórmula especial de Bi-Pro diseñada para definición. Incluye L-Carnitina y CLA para potenciar la quema de grasa mientras preservas masa muscular. La elección inteligente para procesos de corte." data-tags="Con L-Carnitina,Con CLA,Definición,Quema grasa">
                 <div class="product-img-wrap">
-                    <img src="Pripped.jpg" alt="Bi-Pro Ripped">
+                    <img src="Proteinas/Pripped.jpg" alt="Bi-Pro Ripped" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2320,9 +2320,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ProScience Best Protein" data-img="Pbest2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/32987260517586889/573242606513" data-desc="Blend de proteínas de ProScience que combina whey concentrate e isolate para una liberación progresiva de aminoácidos. Excelente perfil nutricional y gran variedad de sabores disponibles." data-tags="Whey Blend,Liberación progresiva,2 Lbs,Varios sabores">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ProScience Best Protein" data-img="Proteinas/Pbest2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/32987260517586889/573242606513" data-desc="Blend de proteínas de ProScience que combina whey concentrate e isolate para una liberación progresiva de aminoácidos. Excelente perfil nutricional y gran variedad de sabores disponibles." data-tags="Whey Blend,Liberación progresiva,2 Lbs,Varios sabores">
                 <div class="product-img-wrap">
-                    <img src="Pbest2lbs.jpg" alt="ProScience Best Protein">
+                    <img src="Proteinas/Pbest2lbs.jpg" alt="ProScience Best Protein" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2334,10 +2334,10 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ON Whey Gold 2 Lbs" data-img="Pon2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-badge="hot" data-wa="https://wa.me/p/23905475465783063/573242606513" data-desc="Gold Standard 100% Whey de Optimum Nutrition. El whey más vendido del mundo. 24g de proteína por porción con blend de Whey Isolate, Concentrate e Hydrolysate. Sabores premium y consistencia probada." data-tags="24g proteína,Whey Gold Standard,2 Lbs,Sabores premium">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ON Whey Gold 2 Lbs" data-img="Proteinas/Pon2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-badge="hot" data-wa="https://wa.me/p/23905475465783063/573242606513" data-desc="Gold Standard 100% Whey de Optimum Nutrition. El whey más vendido del mundo. 24g de proteína por porción con blend de Whey Isolate, Concentrate e Hydrolysate. Sabores premium y consistencia probada." data-tags="24g proteína,Whey Gold Standard,2 Lbs,Sabores premium">
                 <div class="product-img-wrap">
                     <span class="badge badge-hot">⭐ Más vendido</span>
-                    <img src="Pon2lbs.jpg" alt="ON Whey Gold 2 Lbs">
+                    <img src="Proteinas/Pon2lbs.jpg" alt="ON Whey Gold 2 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2349,9 +2349,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ON Whey Gold 5 Lbs" data-img="Pon5lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24261128060148910/573242606513" data-desc="Gold Standard 100% Whey en presentación familiar de 5 Lbs. Ideal para atletas comprometidos que buscan el mejor precio por porción de la proteína #1 del mundo. Rendimiento máximo por inversión." data-tags="24g proteína,5 Lbs,Mejor costo x serv,Gold Standard">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="ON Whey Gold 5 Lbs" data-img="Proteinas/Pon5lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24261128060148910/573242606513" data-desc="Gold Standard 100% Whey en presentación familiar de 5 Lbs. Ideal para atletas comprometidos que buscan el mejor precio por porción de la proteína #1 del mundo. Rendimiento máximo por inversión." data-tags="24g proteína,5 Lbs,Mejor costo x serv,Gold Standard">
                 <div class="product-img-wrap">
-                    <img src="Pon5lbs.jpg" alt="ON Whey Gold 5 Lbs">
+                    <img src="Proteinas/Pon5lbs.jpg" alt="ON Whey Gold 5 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2363,9 +2363,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="MuscleTech NitroTech 2 Lbs" data-img="Pm2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24463007063285491/573242606513" data-desc="NitroTech de MuscleTech es más que una proteína: incluye creatina y aminoácidos esenciales. 30g de proteína por porción. Fórmula con péptidos de whey mejorados para mayor síntesis proteica." data-tags="30g proteína,Con creatina,Con aminoácidos,MuscleTech">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="MuscleTech NitroTech 2 Lbs" data-img="Proteinas/Pm2lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24463007063285491/573242606513" data-desc="NitroTech de MuscleTech es más que una proteína: incluye creatina y aminoácidos esenciales. 30g de proteína por porción. Fórmula con péptidos de whey mejorados para mayor síntesis proteica." data-tags="30g proteína,Con creatina,Con aminoácidos,MuscleTech">
                 <div class="product-img-wrap">
-                    <img src="Pm2lbs.jpg" alt="MuscleTech NitroTech 2 Lbs">
+                    <img src="Proteinas/Pm2lbs.jpg" alt="MuscleTech NitroTech 2 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2377,9 +2377,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="MuscleTech NitroTech 4 Lbs" data-img="Pm4lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24494955860088777/573242606513" data-desc="NitroTech 4 Lbs, la opción más completa para atletas de alto rendimiento. Formula mejorada con proteínas de suero filtradas, creatina incorporada y aminoácidos para máxima recuperación y construcción muscular." data-tags="30g proteína,4 Lbs,Con creatina,Alto rendimiento">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="MuscleTech NitroTech 4 Lbs" data-img="Proteinas/Pm4lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/24494955860088777/573242606513" data-desc="NitroTech 4 Lbs, la opción más completa para atletas de alto rendimiento. Formula mejorada con proteínas de suero filtradas, creatina incorporada y aminoácidos para máxima recuperación y construcción muscular." data-tags="30g proteína,4 Lbs,Con creatina,Alto rendimiento">
                 <div class="product-img-wrap">
-                    <img src="Pm4lbs.jpg" alt="MuscleTech NitroTech 4 Lbs">
+                    <img src="Proteinas/Pm4lbs.jpg" alt="MuscleTech NitroTech 4 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2391,10 +2391,10 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Vitanas Whey Elite 5 Lbs" data-img="Pvit5lbs.jpg" data-cat="Proteínas · Hipocalórica" data-badge="new" data-wa="https://wa.me/p/25430473939942439/573242606513" data-desc="Novedad en el catálogo ADROOS. Vitanas Whey Elite en 5 Lbs — excelente proteína whey con perfil aminoacídico completo y alta digestibilidad. Una opción fresquita con gran relación calidad-precio." data-tags="Nuevo,5 Lbs,Alta digestibilidad,Perfil aminoacídico completo">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Vitanas Whey Elite 5 Lbs" data-img="Proteinas/Pvit5lbs.jpg" data-cat="Proteínas · Hipocalórica" data-badge="new" data-wa="https://wa.me/p/25430473939942439/573242606513" data-desc="Novedad en el catálogo ADROOS. Vitanas Whey Elite en 5 Lbs — excelente proteína whey con perfil aminoacídico completo y alta digestibilidad. Una opción fresquita con gran relación calidad-precio." data-tags="Nuevo,5 Lbs,Alta digestibilidad,Perfil aminoacídico completo">
                 <div class="product-img-wrap">
                     <span class="badge badge-new">🆕 Nuevo</span>
-                    <img src="Pvit5lbs.jpg" alt="Vitanas Whey Elite 5 Lbs">
+                    <img src="Proteinas/Pvit5lbs.jpg" alt="Vitanas Whey Elite 5 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2406,9 +2406,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Vitanas Whey Elite 10 Lbs" data-img="Pvit10lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/25563321256653728/573242606513" data-desc="Formato profesional de Vitanas Whey Elite en 10 Lbs. Para el atleta serio que quiere abastecerse con la mejor relación precio por kilogramo. Calidad premium en el mayor tamaño disponible." data-tags="10 Lbs,Mejor precio/kg,Whey Elite,Profesional">
+            <div class="product-card protein-item hipo" onclick="openModal(this)" data-name="Vitanas Whey Elite 10 Lbs" data-img="Proteinas/Pvit10lbs.jpg" data-cat="Proteínas · Hipocalórica" data-wa="https://wa.me/p/25563321256653728/573242606513" data-desc="Formato profesional de Vitanas Whey Elite en 10 Lbs. Para el atleta serio que quiere abastecerse con la mejor relación precio por kilogramo. Calidad premium en el mayor tamaño disponible." data-tags="10 Lbs,Mejor precio/kg,Whey Elite,Profesional">
                 <div class="product-img-wrap">
-                    <img src="Pvit10lbs.jpg" alt="Vitanas Whey Elite 10 Lbs">
+                    <img src="Proteinas/Pvit10lbs.jpg" alt="Vitanas Whey Elite 10 Lbs" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2420,9 +2420,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hiper" onclick="openModal(this)" data-name="Bi-Pro Mass" data-img="Pmass3lbs.jpg" data-cat="Proteínas · Hipercalórica" data-wa="https://wa.me/p/23870086602620203/573242606513" data-desc="Ganador de peso Bi-Pro Mass con alto contenido calórico y carbohidratos de calidad. Ideal para personas con metabolismo rápido que buscan aumentar masa corporal. Cada porción aporta calorías densas y proteína para construir músculo." data-tags="Alto en calorías,Ganador de peso,Carbohidratos,Para ectomorfos">
+            <div class="product-card protein-item hiper" onclick="openModal(this)" data-name="Bi-Pro Mass" data-img="Proteinas/Hipercaloricas/Pmass3lbs.jpg" data-cat="Proteínas · Hipercalórica" data-wa="https://wa.me/p/23870086602620203/573242606513" data-desc="Ganador de peso Bi-Pro Mass con alto contenido calórico y carbohidratos de calidad. Ideal para personas con metabolismo rápido que buscan aumentar masa corporal. Cada porción aporta calorías densas y proteína para construir músculo." data-tags="Alto en calorías,Ganador de peso,Carbohidratos,Para ectomorfos">
                 <div class="product-img-wrap">
-                    <img src="Pmass3lbs.jpg" alt="Bi-Pro Mass">
+                    <img src="Proteinas/Hipercaloricas/Pmass3lbs.jpg" alt="Bi-Pro Mass" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2434,9 +2434,9 @@
                 </div>
             </div>
 
-            <div class="product-card protein-item hiper" onclick="openModal(this)" data-name="ProScience Smart Gainer" data-img="Psmart.jpg" data-cat="Proteínas · Hipercalórica" data-wa="https://wa.me/p/9905458082896352/573242606513" data-desc="Smart Gainer de ProScience: ganador de masa con carbohidratos inteligentes de digestión lenta. Evita los picos de insulina para una ganancia muscular limpia. Ideal para aumentar peso sin exceso de grasa." data-tags="Carbos lentos,Ganancia limpia,Smart Gainer,Sin pico de insulina">
+            <div class="product-card protein-item hiper" onclick="openModal(this)" data-name="ProScience Smart Gainer" data-img="Proteinas/Hipercaloricas/Psmart.jpg" data-cat="Proteínas · Hipercalórica" data-wa="https://wa.me/p/9905458082896352/573242606513" data-desc="Smart Gainer de ProScience: ganador de masa con carbohidratos inteligentes de digestión lenta. Evita los picos de insulina para una ganancia muscular limpia. Ideal para aumentar peso sin exceso de grasa." data-tags="Carbos lentos,Ganancia limpia,Smart Gainer,Sin pico de insulina">
                 <div class="product-img-wrap">
-                    <img src="Psmart.jpg" alt="ProScience Smart Gainer">
+                    <img src="Proteinas/Hipercaloricas/Psmart.jpg" alt="ProScience Smart Gainer" loading="lazy" decoding="async">
                     <div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div>
                 </div>
                 <div class="product-card-body">
@@ -2461,72 +2461,72 @@
             </div>
         </div>
         <div class="products-grid">
-            <div class="product-card" onclick="openModal(this)" data-name="Super Magnesium HA" data-img="MagnesioHA.jpg" data-badge="hot" data-cat="Salud Natural" data-wa="https://wa.me/p/30726142463650955/573242606513" data-desc="Magnesio en su forma más biodisponible para una absorción óptima. Esencial para más de 300 procesos enzimáticos. Mejora la calidad del sueño, reduce el estrés muscular y favorece la recuperación nocturna. Ideal tomarla antes de dormir." data-tags="Alta absorción,Sueño profundo,Recuperación,300+ funciones">
-                <div class="product-img-wrap"><span class="badge badge-hot">⭐ Más vendido</span><img src="MagnesioHA.jpg" alt="Super Magnesium HA"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Super Magnesium HA" data-img="Salud/MagnesioHA.jpg" data-badge="hot" data-cat="Salud Natural" data-wa="https://wa.me/p/30726142463650955/573242606513" data-desc="Magnesio en su forma más biodisponible para una absorción óptima. Esencial para más de 300 procesos enzimáticos. Mejora la calidad del sueño, reduce el estrés muscular y favorece la recuperación nocturna. Ideal tomarla antes de dormir." data-tags="Alta absorción,Sueño profundo,Recuperación,300+ funciones">
+                <div class="product-img-wrap"><span class="badge badge-hot">⭐ Más vendido</span><img src="Salud/MagnesioHA.jpg" alt="Super Magnesium HA" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Super Magnesium HA</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Super Magnesium HA',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Colágeno Hidrolizado" data-img="ColagenoNA.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/30830197233238022/573242606513" data-desc="Colágeno hidrolizado en péptidos de bajo peso molecular para máxima absorción. Favorece la salud articular, elasticidad de la piel, cabello fuerte y uñas saludables. Ideal combinar con vitamina C para potenciar su síntesis." data-tags="Articulaciones,Piel y cabello,Alta absorción,Péptidos activos">
-                <div class="product-img-wrap"><img src="ColagenoNA.jpg" alt="Colágeno Hidrolizado"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Colágeno Hidrolizado" data-img="Salud/ColagenoNA.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/30830197233238022/573242606513" data-desc="Colágeno hidrolizado en péptidos de bajo peso molecular para máxima absorción. Favorece la salud articular, elasticidad de la piel, cabello fuerte y uñas saludables. Ideal combinar con vitamina C para potenciar su síntesis." data-tags="Articulaciones,Piel y cabello,Alta absorción,Péptidos activos">
+                <div class="product-img-wrap"><img src="Salud/ColagenoNA.jpg" alt="Colágeno Hidrolizado" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Colágeno Hidrolizado</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Colágeno Hidrolizado',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Vitamina IMN" data-img="VitaminaIMN.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24027863493499374/573242606513" data-desc="Complejo vitamínico de IMN formulado para atletas activos. Incluye vitaminas del grupo B, C, D y minerales clave para el rendimiento, el sistema inmune y la energía celular." data-tags="Multivitamínico,Para atletas,Sistema inmune,Energía celular">
-                <div class="product-img-wrap"><img src="VitaminaIMN.jpg" alt="Vitamina IMN"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Vitamina IMN" data-img="Salud/VitaminaIMN.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24027863493499374/573242606513" data-desc="Complejo vitamínico de IMN formulado para atletas activos. Incluye vitaminas del grupo B, C, D y minerales clave para el rendimiento, el sistema inmune y la energía celular." data-tags="Multivitamínico,Para atletas,Sistema inmune,Energía celular">
+                <div class="product-img-wrap"><img src="Salud/VitaminaIMN.jpg" alt="Vitamina IMN" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Vitamina IMN</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Vitamina IMN',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Multivitamínico Completo" data-img="Multivitaminicom.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24190992310539250/573242606513" data-desc="Fórmula completa con más de 20 vitaminas y minerales esenciales. Cubre los requerimientos diarios de micronutrientes que muchas veces faltan en la dieta. Base sólida para cualquier protocolo de suplementación." data-tags="+20 micronutrientes,Base diaria,Cobertura completa,Para todos">
-                <div class="product-img-wrap"><img src="Multivitaminicom.jpg" alt="Multivitamínico Completo"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Multivitamínico Completo" data-img="Salud/Multivitaminicom.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24190992310539250/573242606513" data-desc="Fórmula completa con más de 20 vitaminas y minerales esenciales. Cubre los requerimientos diarios de micronutrientes que muchas veces faltan en la dieta. Base sólida para cualquier protocolo de suplementación." data-tags="+20 micronutrientes,Base diaria,Cobertura completa,Para todos">
+                <div class="product-img-wrap"><img src="Salud/Multivitaminicom.jpg" alt="Multivitamínico Completo" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Multivitamínico Completo</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Multivitamínico Completo',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Nootrópico (Enfoque)" data-img="Nootropico.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24285597814386029/573242606513" data-desc="Complejo nootrópico para mejorar la concentración, el enfoque mental y la memoria. Sin estimulantes agresivos. Ideal para estudiantes, profesionales y deportistas que buscan rendimiento cognitivo." data-tags="Enfoque mental,Sin cafeína,Memoria,Rendimiento cognitivo">
-                <div class="product-img-wrap"><img src="Nootropico.jpg" alt="Nootrópico"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Nootrópico (Enfoque)" data-img="Salud/Nootropico.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/24285597814386029/573242606513" data-desc="Complejo nootrópico para mejorar la concentración, el enfoque mental y la memoria. Sin estimulantes agresivos. Ideal para estudiantes, profesionales y deportistas que buscan rendimiento cognitivo." data-tags="Enfoque mental,Sin cafeína,Memoria,Rendimiento cognitivo">
+                <div class="product-img-wrap"><img src="Salud/Nootropico.jpg" alt="Nootrópico" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Nootrópico (Enfoque)</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Nootrópico (Enfoque)',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="NAC 100 Serv" data-img="Nac100.jpg" data-cat="Salud Natural" data-badge="new" data-wa="https://wa.me/p/25177261168636022/573242606513" data-desc="N-Acetil Cisteína (NAC) con 100 porciones. Potente antioxidante que apoya la salud hepática, pulmonar e inmune. Precursor del glutatión, el antioxidante más poderoso del cuerpo. Popular en protocolos de salud avanzada." data-tags="NAC,Antioxidante,Salud hepática,100 porciones">
-                <div class="product-img-wrap"><span class="badge badge-new">🆕 Nuevo</span><img src="Nac100.jpg" alt="NAC 100 Serv"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="NAC 100 Serv" data-img="Salud/Nac100.jpg" data-cat="Salud Natural" data-badge="new" data-wa="https://wa.me/p/25177261168636022/573242606513" data-desc="N-Acetil Cisteína (NAC) con 100 porciones. Potente antioxidante que apoya la salud hepática, pulmonar e inmune. Precursor del glutatión, el antioxidante más poderoso del cuerpo. Popular en protocolos de salud avanzada." data-tags="NAC,Antioxidante,Salud hepática,100 porciones">
+                <div class="product-img-wrap"><span class="badge badge-new">🆕 Nuevo</span><img src="Salud/Nac100.jpg" alt="NAC 100 Serv" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>NAC 100 Serv</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('NAC 100 Serv',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Liv.52 (Hígado)" data-img="Liv.52.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25901962499395504/573242606513" data-desc="Suplemento Ayurvédico Liv.52 para protección y regeneración hepática. Fórmula con extractos naturales de alcachofa, achicoria y otros hepatoprotectores. Recomendado especialmente durante ciclos de suplementación intensa o exposición a toxinas." data-tags="Hígado,Hepatoprotector,Natural,Ayurvédico">
-                <div class="product-img-wrap"><img src="Liv.52.jpg" alt="Liv.52"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Liv.52 (Hígado)" data-img="Salud/Liv.52.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25901962499395504/573242606513" data-desc="Suplemento Ayurvédico Liv.52 para protección y regeneración hepática. Fórmula con extractos naturales de alcachofa, achicoria y otros hepatoprotectores. Recomendado especialmente durante ciclos de suplementación intensa o exposición a toxinas." data-tags="Hígado,Hepatoprotector,Natural,Ayurvédico">
+                <div class="product-img-wrap"><img src="Salud/Liv.52.jpg" alt="Liv.52" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Liv.52 (Hígado)</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Liv.52 (Hígado)',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Biotina Cabello/Piel" data-img="Biotin.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25653175470978904/573242606513" data-desc="Biotina (Vitamina B7) de alta dosis para fortalecer el cabello, mejorar la textura de la piel y endurecer las uñas. Resultados visibles a partir de las 8-12 semanas de uso continuo." data-tags="Cabello fuerte,Piel saludable,Uñas,Vitamina B7">
-                <div class="product-img-wrap"><img src="Biotin.jpg" alt="Biotina"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Biotina Cabello/Piel" data-img="Salud/Biotin.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25653175470978904/573242606513" data-desc="Biotina (Vitamina B7) de alta dosis para fortalecer el cabello, mejorar la textura de la piel y endurecer las uñas. Resultados visibles a partir de las 8-12 semanas de uso continuo." data-tags="Cabello fuerte,Piel saludable,Uñas,Vitamina B7">
+                <div class="product-img-wrap"><img src="Salud/Biotin.jpg" alt="Biotina" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Biotina Cabello/Piel</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Biotina Cabello/Piel',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Cáscara Sagrada" data-img="Cascara.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25611944968470565/573242606513" data-desc="Extracto de Cáscara Sagrada, laxante natural y suave para el tránsito intestinal. Apoya la salud digestiva y el bienestar gastrointestinal de forma natural sin irritar la mucosa." data-tags="Tránsito intestinal,Natural,Digestivo,Sin irritantes">
-                <div class="product-img-wrap"><img src="Cascara.jpg" alt="Cáscara Sagrada"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Cáscara Sagrada" data-img="Salud/Cascara.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25611944968470565/573242606513" data-desc="Extracto de Cáscara Sagrada, laxante natural y suave para el tránsito intestinal. Apoya la salud digestiva y el bienestar gastrointestinal de forma natural sin irritar la mucosa." data-tags="Tránsito intestinal,Natural,Digestivo,Sin irritantes">
+                <div class="product-img-wrap"><img src="Salud/Cascara.jpg" alt="Cáscara Sagrada" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Cáscara Sagrada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Cáscara Sagrada',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Melatonina (Sueño)" data-img="Melatonina.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/26321323314122208/573242606513" data-desc="Melatonina de liberación controlada para regular el ciclo sueño-vigilia. Ayuda a conciliar el sueño más rápido y mejorar la calidad del descanso profundo. No genera dependencia. Ideal para personas con sueño irregular o turnos nocturnos." data-tags="Ciclo sueño,Sin dependencia,Descanso profundo,Regulador circadiano">
-                <div class="product-img-wrap"><img src="Melatonina.jpg" alt="Melatonina"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Melatonina (Sueño)" data-img="Salud/Melatonina.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/26321323314122208/573242606513" data-desc="Melatonina de liberación controlada para regular el ciclo sueño-vigilia. Ayuda a conciliar el sueño más rápido y mejorar la calidad del descanso profundo. No genera dependencia. Ideal para personas con sueño irregular o turnos nocturnos." data-tags="Ciclo sueño,Sin dependencia,Descanso profundo,Regulador circadiano">
+                <div class="product-img-wrap"><img src="Salud/Melatonina.jpg" alt="Melatonina" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Melatonina (Sueño)</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Melatonina (Sueño)',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Calcio + Vitamina D" data-img="Calcio.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/33871378905810991/573242606513" data-desc="Calcio más vitamina D3 para una absorción óptima. Esencial para la salud ósea y dental, contracción muscular y función nerviosa. La vitamina D3 potencia la absorción del calcio hasta en un 40%." data-tags="Salud ósea,Con Vitamina D3,Absorción potenciada,Huesos fuertes">
-                <div class="product-img-wrap"><img src="Calcio.jpg" alt="Calcio + Vitamina D"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Calcio + Vitamina D" data-img="Salud/Calcio.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/33871378905810991/573242606513" data-desc="Calcio más vitamina D3 para una absorción óptima. Esencial para la salud ósea y dental, contracción muscular y función nerviosa. La vitamina D3 potencia la absorción del calcio hasta en un 40%." data-tags="Salud ósea,Con Vitamina D3,Absorción potenciada,Huesos fuertes">
+                <div class="product-img-wrap"><img src="Salud/Calcio.jpg" alt="Calcio + Vitamina D" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Calcio + Vitamina D</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Calcio + Vitamina D',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Citrato de Potasio" data-img="Potasio.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/26307386022196190/573242606513" data-desc="Citrato de potasio de alta biodisponibilidad. Electrolito fundamental para la función cardíaca, muscular y nerviosa. Previene los calambres musculares y mantiene el equilibrio de fluidos. Esencial para deportistas." data-tags="Electrolito,Anticalorias,Función cardíaca,Deportistas">
-                <div class="product-img-wrap"><img src="Potasio.jpg" alt="Citrato de Potasio"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Citrato de Potasio" data-img="Salud/Potasio.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/26307386022196190/573242606513" data-desc="Citrato de potasio de alta biodisponibilidad. Electrolito fundamental para la función cardíaca, muscular y nerviosa. Previene los calambres musculares y mantiene el equilibrio de fluidos. Esencial para deportistas." data-tags="Electrolito,Anticalorias,Función cardíaca,Deportistas">
+                <div class="product-img-wrap"><img src="Salud/Potasio.jpg" alt="Citrato de Potasio" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Citrato de Potasio</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Citrato de Potasio',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Wellflex (Articulaciones)" data-img="Wellflex.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25426883876961068/573242606513" data-desc="Fórmula articular Wellflex con glucosamina, condroitina y MSM. Triple acción para reducir el dolor articular, regenerar el cartílago y mejorar la movilidad. Ideal para deportistas de impacto y personas con desgaste articular." data-tags="Glucosamina,Condroitina,MSM,Triple acción">
-                <div class="product-img-wrap"><img src="Wellflex.jpg" alt="Wellflex"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Wellflex (Articulaciones)" data-img="Salud/Wellflex.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25426883876961068/573242606513" data-desc="Fórmula articular Wellflex con glucosamina, condroitina y MSM. Triple acción para reducir el dolor articular, regenerar el cartílago y mejorar la movilidad. Ideal para deportistas de impacto y personas con desgaste articular." data-tags="Glucosamina,Condroitina,MSM,Triple acción">
+                <div class="product-img-wrap"><img src="Salud/Wellflex.jpg" alt="Wellflex" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Wellflex (Articulaciones)</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Wellflex (Articulaciones)',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Vitamina C" data-img="Vitc.jpg" data-cat="Salud Natural" data-agotado="true" data-wa="https://wa.me/p/25290632443912081/573242606513" data-desc="Vitamina C (Ácido Ascórbico) de alta potencia. Antioxidante esencial para el sistema inmune, síntesis de colágeno y absorción de hierro. También potencia la síntesis de colágeno cuando se combina con el suplemento de colágeno hidrolizado." data-tags="Inmunidad,Antioxidante,Síntesis colágeno,Alta dosis">
-                <div class="product-img-wrap"><img src="Vitc.jpg" alt="Vitamina C"><div class="img-overlay"><span class="img-overlay-label">⛔ Agotado</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Vitamina C" data-img="Salud/Vitc.jpg" data-cat="Salud Natural" data-agotado="true" data-wa="https://wa.me/p/25290632443912081/573242606513" data-desc="Vitamina C (Ácido Ascórbico) de alta potencia. Antioxidante esencial para el sistema inmune, síntesis de colágeno y absorción de hierro. También potencia la síntesis de colágeno cuando se combina con el suplemento de colágeno hidrolizado." data-tags="Inmunidad,Antioxidante,Síntesis colágeno,Alta dosis">
+                <div class="product-img-wrap"><img src="Salud/Vitc.jpg" alt="Vitamina C" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">⛔ Agotado</span></div></div>
                 <div class="product-card-body"><h3>Vitamina C</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Vitamina C',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Vitamina E" data-img="Vite.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25442935501993623/573242606513" data-desc="Vitamina E (Tocoferol) liposoluble de alta calidad. Potente antioxidante que protege las membranas celulares del daño oxidativo. Favorece la salud cardiovascular, piel y sistema inmune. Excelente complemento para deportistas de resistencia." data-tags="Antioxidante,Liposoluble,Salud cardiovascular,Piel">
-                <div class="product-img-wrap"><img src="Vite.jpg" alt="Vitamina E"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Vitamina E" data-img="Salud/Vite.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25442935501993623/573242606513" data-desc="Vitamina E (Tocoferol) liposoluble de alta calidad. Potente antioxidante que protege las membranas celulares del daño oxidativo. Favorece la salud cardiovascular, piel y sistema inmune. Excelente complemento para deportistas de resistencia." data-tags="Antioxidante,Liposoluble,Salud cardiovascular,Piel">
+                <div class="product-img-wrap"><img src="Salud/Vite.jpg" alt="Vitamina E" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Vitamina E</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Vitamina E',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Ashwagandha" data-img="Ashva60serv.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25543397098654956/573242606513" data-desc="Ashwagandha KSM-66, el extracto más estudiado del adaptógeno más popular. Reduce el cortisol hasta un 28%, mejora la respuesta al estrés, aumenta la testosterona naturalmente y mejora la calidad del sueño. Imprescindible en cualquier protocolo de bienestar." data-tags="KSM-66,Reduce cortisol,Adaptógeno,Testosterona natural">
-                <div class="product-img-wrap"><img src="Ashva60serv.jpg" alt="Ashwagandha"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Ashwagandha" data-img="Salud/Ashva60serv.jpg" data-cat="Salud Natural" data-wa="https://wa.me/p/25543397098654956/573242606513" data-desc="Ashwagandha KSM-66, el extracto más estudiado del adaptógeno más popular. Reduce el cortisol hasta un 28%, mejora la respuesta al estrés, aumenta la testosterona naturalmente y mejora la calidad del sueño. Imprescindible en cualquier protocolo de bienestar." data-tags="KSM-66,Reduce cortisol,Adaptógeno,Testosterona natural">
+                <div class="product-img-wrap"><img src="Salud/Ashva60serv.jpg" alt="Ashwagandha" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Ashwagandha</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Ashwagandha',this)">+ Cesta</button></div></div>
             </div>
-            <div class="product-card" onclick="openModal(this)" data-name="Cartílago de Tiburón" data-img="CartilagoTiburon.jpg" data-cat="Salud Natural" data-wa="https://wa.me/573242606513" data-desc="Cartílago de tiburón rico en condroitina sulfato. Apoya la regeneración del cartílago articular y reduce la inflamación. Actualmente agotado. Contáctanos por WhatsApp para lista de espera." data-tags="Condroitina,Articulaciones,Regeneración,Próximamente">
-                <div class="product-img-wrap"><img src="CartilagoTiburon.jpg" alt="Cartílago de Tiburón"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Cartílago de Tiburón" data-img="Salud/CartilagoTiburon.jpg" data-cat="Salud Natural" data-wa="https://wa.me/573242606513" data-desc="Cartílago de tiburón rico en condroitina sulfato. Apoya la regeneración del cartílago articular y reduce la inflamación. Actualmente agotado. Contáctanos por WhatsApp para lista de espera." data-tags="Condroitina,Articulaciones,Regeneración,Próximamente">
+                <div class="product-img-wrap"><img src="Salud/CartilagoTiburon.jpg" alt="Cartílago de Tiburón" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Cartílago de Tiburón</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy agotado" disabled>AGOTADO</button></div></div>
             </div>
         </div>
@@ -2549,24 +2549,24 @@
     <div class="products-grid">
 
         <!-- CAMISILLAS -->
-        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Camisilla Importada" data-img="EI.jpg" data-cat="Ropa · Camisilla Importada" data-wa="https://wa.me/p/33207499735561483/573242606513" data-desc="Camisilla deportiva importada en tejido Dri-Fit: la tela técnica que aleja el sudor de tu piel y te mantiene seco y fresco entrenamiento tras entrenamiento. Corte ergonómico que se mueve contigo, sin rozaduras ni restricciones. La elegida por quienes entrenan duro y no quieren sentirlo en la ropa." data-tags="Importada,Dri-Fit,Transpirable"><div class="product-img-wrap"><img src="EI.jpg" alt="Camisilla Importada"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camisilla Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camisilla Importada ',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Camisilla Importada" data-img="Ropa%20deportiva/EI.jpg" data-cat="Ropa · Camisilla Importada" data-wa="https://wa.me/p/33207499735561483/573242606513" data-desc="Camisilla deportiva importada en tejido Dri-Fit: la tela técnica que aleja el sudor de tu piel y te mantiene seco y fresco entrenamiento tras entrenamiento. Corte ergonómico que se mueve contigo, sin rozaduras ni restricciones. La elegida por quienes entrenan duro y no quieren sentirlo en la ropa." data-tags="Importada,Dri-Fit,Transpirable"><div class="product-img-wrap"><img src="Ropa%20deportiva/EI.jpg" alt="Camisilla Importada" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camisilla Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camisilla Importada',this)">+ Cesta</button></div></div></div>
 
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Camisilla Nacional" data-img="EN.jpg" data-cat="Ropa · Camisilla Nacional" data-wa="https://wa.me/p/27324584683890402/573242606513" data-desc="Camisilla deportiva de fabricación nacional en tela fresca y liviana, pensada para tu entrenamiento diario. La mejor relación calidad-precio del catálogo: rendimiento real sin pagar de más por sobrecosto de importación. Ideal si entrenas seguido y quieres tener varias en tu clóset." data-tags="Nacional,Buen precio,Cómoda,Transpirable"><div class="product-img-wrap"><img src="EN.jpg" alt="Camisilla Nacional"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camisilla Nacional</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camisilla Nacional',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Camisilla Nacional" data-img="Ropa%20deportiva/EN.jpg" data-cat="Ropa · Camisilla Nacional" data-wa="https://wa.me/p/27324584683890402/573242606513" data-desc="Camisilla deportiva de fabricación nacional en tela fresca y liviana, pensada para tu entrenamiento diario. La mejor relación calidad-precio del catálogo: rendimiento real sin pagar de más por sobrecosto de importación. Ideal si entrenas seguido y quieres tener varias en tu clóset." data-tags="Nacional,Buen precio,Cómoda,Transpirable"><div class="product-img-wrap"><img src="Ropa%20deportiva/EN.jpg" alt="Camisilla Nacional" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camisilla Nacional</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camisilla Nacional',this)">+ Cesta</button></div></div></div>
 
         <!-- CAMISETAS -->
-        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Camiseta Importada" data-img="CI.jpg" data-cat="Ropa · Camiseta Importada" data-wa="https://wa.me/p/25279770708360587/573242606513" data-desc="Camiseta importada en tejido Dri-Fit de alta transpirabilidad, diseñada para mantenerte fresco desde el calentamiento hasta la última serie. Corte atlético cómodo que se adapta a tu movimiento, ya sea en el gym, corriendo o en el día a día. Calidad importada que se nota desde el primer uso." data-tags="Importada,Dri-Fit,Corte atlético"><div class="product-img-wrap"><img src="CI.jpg" alt="Camiseta Importada"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camiseta Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camiseta Importada',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Camiseta Importada" data-img="Ropa%20deportiva/CI.jpg" data-cat="Ropa · Camiseta Importada" data-wa="https://wa.me/p/25279770708360587/573242606513" data-desc="Camiseta importada en tejido Dri-Fit de alta transpirabilidad, diseñada para mantenerte fresco desde el calentamiento hasta la última serie. Corte atlético cómodo que se adapta a tu movimiento, ya sea en el gym, corriendo o en el día a día. Calidad importada que se nota desde el primer uso." data-tags="Importada,Dri-Fit,Corte atlético"><div class="product-img-wrap"><img src="Ropa%20deportiva/CI.jpg" alt="Camiseta Importada" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camiseta Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camiseta Importada',this)">+ Cesta</button></div></div></div>
 
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Camiseta Nacional" data-img="CN.jpg" data-cat="Ropa · Camiseta Nacional" data-wa="https://wa.me/p/25596448220023377/573242606513" data-desc="Camiseta de la Selección Colombia, fabricación nacional en tela transpirable de buena calidad. Perfecta para llevar tu orgullo tricolor a la cancha, al gym o a ver el partido con los amigos. Edición que se agota rápido — asegura la tuya." data-tags="Nacional,Selección Colombia,Fútbol,Transpirable"><div class="product-img-wrap"><img src="Seleccion.jpg" alt="Camiseta Selección Colombia"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camiseta Nacional Selección Colombia</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camiseta Nacional Selección Colombia',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Camiseta Nacional Selección Colombia" data-img="Ropa%20deportiva/Seleccion.jpg" data-cat="Ropa · Camiseta Nacional" data-wa="https://wa.me/p/25596448220023377/573242606513" data-desc="Camiseta de la Selección Colombia, fabricación nacional en tela transpirable de buena calidad. Perfecta para llevar tu orgullo tricolor a la cancha, al gym o a ver el partido con los amigos. Edición que se agota rápido — asegura la tuya." data-tags="Nacional,Selección Colombia,Fútbol,Transpirable"><div class="product-img-wrap"><img src="Ropa%20deportiva/Seleccion.jpg" alt="Camiseta Selección Colombia" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Camiseta Nacional Selección Colombia</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Camiseta Nacional Selección Colombia',this)">+ Cesta</button></div></div></div>
 
         <!-- PANTALONETAS -->
-        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Pantaloneta con Licra Importada" data-img="PICL1.jpg" data-imgs="PICL1.jpg,PIL2.jpg" data-cat="Ropa · Pantaloneta Importada" data-wa="https://wa.me/p/25783256487976410/573242606513" data-desc="Pantaloneta running importada con licra interior en tejido Dri-Fit ultraligero: cero rozaduras, cero distracciones, solo rendimiento. Cintura elástica ajustable para un calce perfecto en cada movimiento. Ideal para running, CrossFit o entrenamiento de alta intensidad. Disponible en azul, verde, negro y gris — pregúntanos por WhatsApp el color que prefieras." data-tags="Importada,Dri-Fit,Con Licra,Varios colores"><div class="product-img-wrap"><img src="PICL1.jpg" alt="Pantaloneta con Licra Importada"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta con Licra Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta con Licra Importada',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Pantaloneta con Licra Importada" data-img="Ropa%20deportiva/PICL1.jpg" data-imgs="Ropa%20deportiva/PICL1.jpg,Ropa%20deportiva/PICL2.jpg" data-cat="Ropa · Pantaloneta Importada" data-wa="https://wa.me/p/25783256487976410/573242606513" data-desc="Pantaloneta running importada con licra interior en tejido Dri-Fit ultraligero: cero rozaduras, cero distracciones, solo rendimiento. Cintura elástica ajustable para un calce perfecto en cada movimiento. Ideal para running, CrossFit o entrenamiento de alta intensidad. Disponible en azul, verde, negro y gris — pregúntanos por WhatsApp el color que prefieras." data-tags="Importada,Dri-Fit,Con Licra,Varios colores"><div class="product-img-wrap"><img src="Ropa%20deportiva/PICL1.jpg" alt="Pantaloneta con Licra Importada" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta con Licra Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta con Licra Importada',this)">+ Cesta</button></div></div></div>
 
-        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Pantaloneta sin Licra Importada" data-img="Shorts1.jpg" data-cat="Ropa · Pantaloneta Importada" data-wa="https://wa.me/573242606513" data-desc="Pantaloneta sin licra importada en tejido Dri-Fit de alto rendimiento, con un ajuste cómodo y un diseño que combina estilo con funcionalidad. Perfecta para gym, caminata o para llevar el look deportivo a la calle sin sacrificar comodidad." data-tags="Importada,Dri-Fit,Sin Licra,Cómoda"><div class="product-img-wrap"><img src="Shorts1.jpg" alt="Pantaloneta sin Licra Importada"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta sin Licra Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta sin Licra Importada',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Pantaloneta sin Licra Importada" data-img="Ropa%20deportiva/Shorts1.jpg" data-cat="Ropa · Pantaloneta Importada" data-wa="https://wa.me/573242606513" data-desc="Pantaloneta sin licra importada en tejido Dri-Fit de alto rendimiento, con un ajuste cómodo y un diseño que combina estilo con funcionalidad. Perfecta para gym, caminata o para llevar el look deportivo a la calle sin sacrificar comodidad." data-tags="Importada,Dri-Fit,Sin Licra,Cómoda"><div class="product-img-wrap"><img src="Ropa%20deportiva/Shorts1.jpg" alt="Pantaloneta sin Licra Importada" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta sin Licra Importada</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta sin Licra Importada',this)">+ Cesta</button></div></div></div>
 
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Pantaloneta con Licra Nacional" data-img="PNCL.jpg" data-cat="Ropa · Pantaloneta Nacional" data-wa="https://wa.me/p/27324584683890402/573242606513" data-desc="Pantaloneta con licra de fabricación nacional en tela cómoda y funcional, a un precio pensado para entrenar todos los días sin preocuparte por el desgaste. La opción inteligente para armar tu rutina de entrenamiento sin gastar de más." data-tags="Nacional,Con Licra,Buen precio,Cómoda"><div class="product-img-wrap"><img src="PNCL.jpg" alt="Pantaloneta con Licra Nacional"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta con Licra Nacional</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta con Licra Nacional',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Pantaloneta con Licra Nacional" data-img="Ropa%20deportiva/PNCL.jpg" data-cat="Ropa · Pantaloneta Nacional" data-wa="https://wa.me/p/27324584683890402/573242606513" data-desc="Pantaloneta con licra de fabricación nacional en tela cómoda y funcional, a un precio pensado para entrenar todos los días sin preocuparte por el desgaste. La opción inteligente para armar tu rutina de entrenamiento sin gastar de más." data-tags="Nacional,Con Licra,Buen precio,Cómoda"><div class="product-img-wrap"><img src="Ropa%20deportiva/PNCL.jpg" alt="Pantaloneta con Licra Nacional" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Pantaloneta con Licra Nacional</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Pantaloneta con Licra Nacional',this)">+ Cesta</button></div></div></div>
 
         <!-- LICRA MUJER -->
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Licra Deportiva Mujer" data-img="LicraPro.jpg" data-cat="Ropa · Mujer" data-wa="https://wa.me/573242606513" data-desc="Licra deportiva para mujer en tela compresiva de alto rendimiento, diseñada para moldear y realzar la figura mientras te da soporte real en cada sentadilla, cardio o clase de baile. Alta elasticidad y durabilidad hechas para entrenamientos de alta intensidad, sin transparencias ni deformación con el uso." data-tags="Compresiva,Moldea figura,Alta elasticidad,Mujer"><div class="product-img-wrap"><img src="LicraPro.jpg" alt="Licra Deportiva Mujer"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Licra Deportiva Mujer</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Licra Deportiva Mujer',this)">+ Cesta</button></div></div></div>
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Licra Deportiva Mujer" data-img="img-placeholder.svg" data-cat="Ropa · Mujer" data-wa="https://wa.me/573242606513" data-desc="Licra deportiva para mujer en tela compresiva de alto rendimiento, diseñada para moldear y realzar la figura mientras te da soporte real en cada sentadilla, cardio o clase de baile. Alta elasticidad y durabilidad hechas para entrenamientos de alta intensidad, sin transparencias ni deformación con el uso." data-tags="Compresiva,Moldea figura,Alta elasticidad,Mujer"><div class="product-img-wrap"><img src="img-placeholder.svg" alt="Licra Deportiva Mujer" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Licra Deportiva Mujer</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Licra Deportiva Mujer',this)">+ Cesta</button></div></div></div>
 
     </div>
 
@@ -2576,26 +2576,23 @@
     <h3 class="section-title" style="text-align:left;font-size:1.6rem;margin-bottom:20px;">COMBOS ROPA</h3>
     <div class="products-grid">
 
-        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Combo Importado: Camisilla o Camiseta + Pantaloneta" data-img="CICP.jpg" data-cat="Combo Ropa · Importado" data-badge="hot" data-wa="https://wa.me/p/37159487823695671/573242606513" data-desc="Arma tu set completo: elige camisilla o camiseta importada + pantaloneta con licra importada, ambas en tejido Dri-Fit. El combo más pedido para entrenar con estilo de pies a cabeza, con un precio especial por comprar conjunto en vez de piezas sueltas. Personaliza colores y tallas por WhatsApp." data-tags="Importado,Dri-Fit,Ahorro,Personalizable,Combo">
+        <div class="product-card clothing-item importada" onclick="openModal(this)" data-name="Combo Importado: Camisilla o Camiseta + Pantaloneta" data-img="Ropa%20deportiva/CICP.jpg" data-cat="Combo Ropa · Importado" data-badge="hot" data-wa="https://wa.me/p/37159487823695671/573242606513" data-desc="Arma tu set completo: elige camisilla o camiseta importada + pantaloneta con licra importada, ambas en tejido Dri-Fit. El combo más pedido para entrenar con estilo de pies a cabeza, con un precio especial por comprar conjunto en vez de piezas sueltas. Personaliza colores y tallas por WhatsApp." data-tags="Importado,Dri-Fit,Ahorro,Personalizable,Combo">
             <span class="combo-badge">COMBO</span>
-            <div class="product-img-wrap" style="margin-top:20px;"><img src="CICP2.jpg" alt="Combo Importado"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-img-wrap" style="margin-top:20px;"><img src="Ropa%20deportiva/CICP2.jpg" alt="Combo Importado" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
             <div class="product-card-body"><h3>Combo Importado: Camisilla o Camiseta + Pantaloneta</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Combo Importado: Camisilla o Camiseta + Pantaloneta',this)">+ Cesta</button></div></div>
         </div>
 
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Combo Nacional: Camisilla + Pantaloneta" data-img="CNEP.jpg" data-cat="Combo Ropa · Nacional" data-wa="https://wa.me/p/37465898283056267/573242606513" data-desc="Camisilla + pantaloneta con licra, ambas nacionales. La opción más económica del catálogo para entrenar cómodo todos los días sin sacrificar calidad ni tener que elegir entre precio y rendimiento." data-tags="Nacional,Ahorro,Combo,Económico">
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Combo Nacional: Camisilla + Pantaloneta" data-img="Ropa%20deportiva/CNEP.jpg" data-cat="Combo Ropa · Nacional" data-wa="https://wa.me/p/37465898283056267/573242606513" data-desc="Camisilla + pantaloneta con licra, ambas nacionales. La opción más económica del catálogo para entrenar cómodo todos los días sin sacrificar calidad ni tener que elegir entre precio y rendimiento." data-tags="Nacional,Ahorro,Combo,Económico">
             <span class="combo-badge">COMBO</span>
-            <div class="product-img-wrap" style="margin-top:20px;"><img src="CNEP.jpg" alt="Combo Nacional Camisilla"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-img-wrap" style="margin-top:20px;"><img src="Ropa%20deportiva/CNEP.jpg" alt="Combo Nacional Camisilla" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
             <div class="product-card-body"><h3>Combo Nacional: Camisilla + Pantaloneta</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Combo Nacional: Camisilla + Pantaloneta',this)">+ Cesta</button></div></div>
         </div>
 
-        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Combo Nacional: Camiseta + Pantaloneta" data-img="ComboNacional2.jpg" data-cat="Combo Ropa · Nacional" data-wa="https://wa.me/573242606513?text=Hola%20ADROOS%20👋%2C%20me%20interesa%20el%20Combo%20Nacional%20Camiseta%20%2B%20Pantaloneta" data-desc="Camiseta + pantaloneta con licra, conjunto 100% nacional a un precio que no vas a encontrar comprando por separado. Ideal si quieres renovar tu ropa de entrenamiento sin romper el presupuesto." data-tags="Nacional,Ahorro,Combo,Conjunto completo">
+        <div class="product-card clothing-item nacional" onclick="openModal(this)" data-name="Combo Nacional: Camiseta + Pantaloneta" data-img="img-placeholder.svg" data-cat="Combo Ropa · Nacional" data-wa="https://wa.me/573242606513?text=Hola%20ADROOS%20👋%2C%20me%20interesa%20el%20Combo%20Nacional%20Camiseta%20%2B%20Pantaloneta" data-desc="Camiseta + pantaloneta con licra, conjunto 100% nacional a un precio que no vas a encontrar comprando por separado. Ideal si quieres renovar tu ropa de entrenamiento sin romper el presupuesto." data-tags="Nacional,Ahorro,Combo,Conjunto completo">
             <span class="combo-badge">COMBO</span>
-            <div class="product-img-wrap" style="margin-top:20px;"><img src="ComboNacional2.jpg" alt="Combo Nacional Camiseta"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+            <div class="product-img-wrap" style="margin-top:20px;"><img src="img-placeholder.svg" alt="Combo Nacional Camiseta" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
             <div class="product-card-body"><h3>Combo Nacional: Camiseta + Pantaloneta</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Combo Nacional: Camiseta + Pantaloneta',this)">+ Cesta</button></div></div>
         </div>
-    </div>
-</section>
-
     </div>
 </section>
 
@@ -2609,7 +2606,7 @@
             </div>
         </div>
         <div class="products-grid">
-            <div class="product-card" onclick="openModal(this)" data-name="Termos 20k" data-img="Termos20.jpg" data-cat="Accesorios" data-wa="https://wa.me/573242606513" data-desc="Termo deportivo premium de 20oz. Mantiene tus bebidas frías hasta 24h o calientes hasta 12h. Acero inoxidable de grado alimentario, libre de BPA. Perfecto para el gym, la oficina o el día a día." data-tags="20oz,Acero inoxidable,Sin BPA,24h frío/12h caliente"><div class="product-img-wrap"><img src="Termos20.jpg" alt="Termos 20k"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Termos 20k</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Termos 20k',this)">+ Cesta</button></div></div></div>
+            <div class="product-card" onclick="openModal(this)" data-name="Termos 20k" data-img="Accesorios/Termos20.jpg" data-cat="Accesorios" data-wa="https://wa.me/573242606513" data-desc="Termo deportivo premium de 20oz. Mantiene tus bebidas frías hasta 24h o calientes hasta 12h. Acero inoxidable de grado alimentario, libre de BPA. Perfecto para el gym, la oficina o el día a día." data-tags="20oz,Acero inoxidable,Sin BPA,24h frío/12h caliente"><div class="product-img-wrap"><img src="Accesorios/Termos20.jpg" alt="Termos 20k" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div><div class="product-card-body"><h3>Termos 20k</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Termos 20k',this)">+ Cesta</button></div></div></div>
         </div>
     </section>
 
@@ -2625,7 +2622,7 @@
         <div class="products-grid">
             <div class="product-card" onclick="openModal(this)" data-name="Combo Masa: Proteína + Creatina" data-img="logo-adroos.jpg" data-cat="Combos Elite" data-badge="sale" data-wa="https://wa.me/573242606513?text=Hola!%20Me%20interesa%20el%20Combo%20Masa%20Muscular" data-desc="El combo más poderoso para ganar masa muscular: proteína whey + creatina. Estas dos son la combinación más respaldada por la ciencia para maximizar la síntesis proteica y el rendimiento. Consulta por WhatsApp para personalizar el combo según tu objetivo y presupuesto." data-tags="Ciencia respaldada,Ahorro garantizado,Personalizable,Masa muscular">
                 <span class="combo-badge">PROMO ADROOS</span>
-                <div class="product-img-wrap" style="margin-top:20px;"><img src="logo-adroos.jpg" alt="Combo Masa"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
+                <div class="product-img-wrap" style="margin-top:20px;"><img src="logo-adroos.jpg" alt="Combo Masa" loading="lazy" decoding="async"><div class="img-overlay"><span class="img-overlay-label">Ver detalle</span></div></div>
                 <div class="product-card-body"><h3>Combo Masa: Proteína + Creatina</h3><div class="card-actions"><button class="btn-detail" onclick="event.stopPropagation();openModal(this.closest('.product-card'))">Detalle</button><button class="btn-buy" onclick="event.stopPropagation();addToCart('Combo Masa: Proteína + Creatina',this)">+ Cesta</button></div></div>
             </div>
         </div>
@@ -2692,7 +2689,7 @@
     <div class="about-inner">
         <div class="about-img-col">
             <div class="about-img-wrap">
-                <img src="foto-fundador.jpg" alt="Fundador ADROOS" class="about-photo">
+                <img src="foto-fundador.jpg" alt="Fundador ADROOS" class="about-photo" loading="lazy" decoding="async">
                 <div class="about-img-deco"></div>
             </div>
             <div class="about-stats">
@@ -2725,25 +2722,25 @@
     <h2 class="section-title">ELLOS YA CONFÍAN EN ADROOS</h2>
     <p class="section-sub">Desde Manizales hasta todo el país — esto dicen nuestros clientes</p>
     <div class="testimonials-grid">
-        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio1.jpg" alt="Cliente Medellín"><div class="t-city-badge">📍 Medellín</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Increíble servicio. Me asesoraron perfectamente y el producto llegó súper bien empacado. 100% recomendado."</p><span class="t-name">— Cliente verificado</span></div></div>
-        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio2.jpg" alt="Cliente Cali"><div class="t-city-badge">📍 Cali</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"La asesoría fue clave. No sabía qué suplemento tomar y me explicaron todo con detalle. Ya voy por mi segunda compra."</p><span class="t-name">— Cliente verificado</span></div></div>
-        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio3.jpg" alt="Cliente Bogotá"><div class="t-city-badge">📍 Bogotá</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Rápido, confiable y con productos originales. El empaque llegó perfecto y el precio mucho mejor que en otras tiendas."</p><span class="t-name">— Cliente verificado</span></div></div>
-        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio4.jpg" alt="Cliente Manzanares"><div class="t-city-badge">📍 Manzanares</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Lo que más me gustó fue la honestidad. Me dijeron exactamente qué tomar para mis objetivos sin intentar venderme más de lo necesario."</p><span class="t-name">— Cliente verificado</span></div></div>
+        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio1.jpg" alt="Cliente Medellín" loading="lazy" decoding="async"><div class="t-city-badge">📍 Medellín</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Increíble servicio. Me asesoraron perfectamente y el producto llegó súper bien empacado. 100% recomendado."</p><span class="t-name">— Cliente verificado</span></div></div>
+        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio2.jpg" alt="Cliente Cali" loading="lazy" decoding="async"><div class="t-city-badge">📍 Cali</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"La asesoría fue clave. No sabía qué suplemento tomar y me explicaron todo con detalle. Ya voy por mi segunda compra."</p><span class="t-name">— Cliente verificado</span></div></div>
+        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio3.jpg" alt="Cliente Bogotá" loading="lazy" decoding="async"><div class="t-city-badge">📍 Bogotá</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Rápido, confiable y con productos originales. El empaque llegó perfecto y el precio mucho mejor que en otras tiendas."</p><span class="t-name">— Cliente verificado</span></div></div>
+        <div class="testimonial-card"><div class="t-img-wrap"><img src="testimonio4.jpg" alt="Cliente Manzanares" loading="lazy" decoding="async"><div class="t-city-badge">📍 Manzanares</div></div><div class="t-body"><div class="t-stars">★★★★★</div><p class="t-text">"Lo que más me gustó fue la honestidad. Me dijeron exactamente qué tomar para mis objetivos sin intentar venderme más de lo necesario."</p><span class="t-name">— Cliente verificado</span></div></div>
     </div>
     <div class="shipment-strip">
         <p class="section-label" style="margin-bottom:16px;">Así llegan tus pedidos</p>
         <div class="shipment-photos">
-            <div class="ship-photo"><img src="envio1.jpg" alt="Envío ADROOS"></div>
-            <div class="ship-photo"><img src="envio2.jpg" alt="Envío ADROOS"></div>
-            <div class="ship-photo"><img src="envio3.jpg" alt="Envío ADROOS"></div>
-            <div class="ship-photo"><img src="envio4.jpg" alt="Envío ADROOS"></div>
+            <div class="ship-photo"><img src="envio1.jpg" alt="Envío ADROOS" loading="lazy" decoding="async"></div>
+            <div class="ship-photo"><img src="envio2.jpg" alt="Envío ADROOS" loading="lazy" decoding="async"></div>
+            <div class="ship-photo"><img src="envio3.jpg" alt="Envío ADROOS" loading="lazy" decoding="async"></div>
+            <div class="ship-photo"><img src="envio4.jpg" alt="Envío ADROOS" loading="lazy" decoding="async"></div>
         </div>
     </div>
 </section>
 
 <!-- WhatsApp -->
-<a href="https://wa.me/573242606513?text=Hola%20ADROOS%20👋%2C%20necesito%20asesoría%20personalizada." class="whatsapp-float" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30" alt="WhatsApp">
+<a href="https://wa.me/573242606513?text=Hola%20ADROOS%20👋%2C%20necesito%20asesoría%20personalizada." class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
 <!-- FOOTER -->
@@ -2759,7 +2756,7 @@
     </div>
     <a href="https://www.instagram.com/adro.ss" target="_blank" class="footer-ig">📸 Síguenos en @adro.ss</a>
     <div class="divider" style="max-width:400px;margin:20px auto;"><div class="divider-line"></div><span style="color:rgba(212,175,55,0.3);font-size:0.8rem;">✦</span><div class="divider-line"></div></div>
-    <p class="footer-copy">© 2025 ADROOS STORE — Elite Sport Supplements · Todos los derechos reservados</p>
+    <p class="footer-copy">© 2026 ADROOS STORE — Elite Sport Supplements · Todos los derechos reservados</p>
 </footer>
 
 <script>
@@ -2790,7 +2787,7 @@
     'Vitanas Whey Elite 10 Lbs':     605,
  
     // ── SALUD NATURAL ─────────────────────────
-    'NAC 100 Serv':                   900,
+    'NAC 100 Serv':                   90,   // corregido: antes 900 (= $900.000, valor fuera de rango)
     'Ashwagandha':                    62,
     'Biotina Cabello/Piel':           62,  // 120 perlas; si tienes 90 perlas → 65000
     'Super Magnesium HA':             88,
@@ -2828,7 +2825,8 @@
  
 /* ── Formatea número como precio colombiano ── */
 function formatPrice(n) {
-    return '$' + n.toLocaleString('es-CO');
+    // Los valores de PRICES están en miles de pesos (ej: 200 = $200.000)
+    return '$' + (n * 1000).toLocaleString('es-CO');
 }
  
 /* ── Inyecta precio en tarjetas (se llama al cargar) ── */
@@ -3011,7 +3009,7 @@ function openModal(card) {
         imgs.forEach((src, i) => {
             const t = document.createElement('div');
             t.className = 'modal-thumb' + (i === 0 ? ' active' : '');
-            t.innerHTML = `<img src="${src}">`;
+            t.innerHTML = `<img src="${src}" loading="lazy" decoding="async">`;
             t.onclick = () => {
                 document.getElementById('modal-img').src = src;
                 thumbsEl.querySelectorAll('.modal-thumb').forEach(x => x.classList.remove('active'));
