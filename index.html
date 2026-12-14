@@ -1634,88 +1634,6 @@
         .ship-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
         .ship-photo:hover img { transform: scale(1.06); }
 
-        /* ── GUIDE SECTION ── */
-        .guide-section {
-            padding: 80px 0;
-            background: var(--black);
-            margin-top: 80px;
-        }
-
-        .guide-section .section-title { color: #fff; }
-        .guide-section .section-label { color: var(--gold-bright); }
-        .guide-section .section-sub { color: rgba(255,255,255,0.4); }
-
-        .guide-tabs {
-            display: flex; gap: 8px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin: 30px 0 40px;
-        }
-
-        .guide-tab {
-            padding: 10px 24px;
-            border-radius: 50px;
-            border: 1px solid rgba(184,148,42,0.25);
-            background: transparent;
-            color: rgba(255,255,255,0.5);
-            font-family: 'Outfit', sans-serif;
-            font-size: 0.85rem; font-weight: 600;
-            cursor: pointer;
-            transition: 0.3s;
-            letter-spacing: 0.5px;
-        }
-
-        .guide-tab:hover { border-color: var(--gold); color: var(--gold); }
-        .guide-tab.active { background: var(--gold); color: #000; border-color: var(--gold); }
-
-        .guide-panel { display: none; animation: fadeUp 0.4s ease; }
-        .guide-panel.active { display: block; }
-
-        .guide-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 16px;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .guide-card {
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(184,148,42,0.12);
-            border-radius: 20px;
-            padding: 28px 24px;
-            transition: 0.3s;
-        }
-
-        .guide-card:hover { border-color: rgba(184,148,42,0.35); background: rgba(255,255,255,0.06); }
-        .guide-card-icon { font-size: 2rem; margin-bottom: 14px; display: block; }
-
-        .guide-card h4 {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 1.2rem;
-            letter-spacing: 2px;
-            color: var(--gold-bright);
-            margin-bottom: 10px;
-        }
-
-        .guide-card p { color: rgba(255,255,255,0.5); font-size: 0.85rem; line-height: 1.7; margin-bottom: 16px; }
-
-        .guide-products { display: flex; flex-wrap: wrap; gap: 6px; }
-
-        .guide-tag {
-            background: rgba(184,148,42,0.1);
-            border: 1px solid rgba(184,148,42,0.2);
-            color: var(--gold-bright);
-            font-size: 0.7rem; font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 20px;
-            cursor: pointer;
-            transition: 0.2s;
-        }
-
-        .guide-tag:hover { background: var(--gold); color: #000; }
-
         /* ── FOOTER ── */
         footer {
             background: var(--black);
@@ -3295,47 +3213,6 @@
 
 </div><!-- /main-container -->
 
-<!-- ════════ GUÍA DE SUPLEMENTOS ════════ -->
-<section class="guide-section">
-    <p class="section-label">Según tu objetivo</p>
-    <h2 class="section-title">¿QUÉ DEBERÍAS TOMAR?</h2>
-    <p class="section-sub">Selecciona tu meta y te mostramos qué suplementos son ideales para ti</p>
-    <div class="guide-tabs">
-        <button class="guide-tab active" onclick="switchGuide('masa',this)">💪 Ganar Masa</button>
-        <button class="guide-tab" onclick="switchGuide('definicion',this)">🔥 Definición</button>
-        <button class="guide-tab" onclick="switchGuide('salud',this)">🌿 Salud General</button>
-        <button class="guide-tab" onclick="switchGuide('rendimiento',this)">⚡ Rendimiento</button>
-    </div>
-    <div id="guide-masa" class="guide-panel active">
-        <div class="guide-cards">
-            <div class="guide-card"><span class="guide-card-icon">🥤</span><h4>Proteína Hipercalórica</h4><p>Base fundamental para el crecimiento muscular. Aporta calorías y proteínas de alta calidad para la recuperación y síntesis muscular.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('proteinas')">Bi-Pro Mass</span><span class="guide-tag" onclick="showCategory('proteinas')">Smart Gainer</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">⚡</span><h4>Creatina</h4><p>Mejora la fuerza, la potencia y el volumen muscular. Es el suplemento más estudiado y efectivo para ganar masa.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('creatinas')">ON Creatine</span><span class="guide-tag" onclick="showCategory('creatinas')">Dymatize</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">😴</span><h4>Recuperación Nocturna</h4><p>El crecimiento ocurre mientras duermes. El magnesio y la melatonina optimizan tu descanso y la recuperación muscular.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Magnesium HA</span><span class="guide-tag" onclick="showCategory('salud')">Melatonina</span></div></div>
-        </div>
-    </div>
-    <div id="guide-definicion" class="guide-panel">
-        <div class="guide-cards">
-            <div class="guide-card"><span class="guide-card-icon">🥩</span><h4>Proteína Hipocalórica</h4><p>Mantén tu masa muscular mientras reduces grasa. Alta en proteína, baja en carbohidratos y grasas.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('proteinas')">Bi-Pro Ripped</span><span class="guide-tag" onclick="showCategory('proteinas')">ON Whey Gold</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">🧠</span><h4>Enfoque y Energía</h4><p>Mantén tu concentración y energía en el déficit calórico. Entrena fuerte sin estimulantes agresivos.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Nootrópico</span><span class="guide-tag" onclick="showCategory('salud')">Vitamina C</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">🦴</span><h4>Protección Articular</h4><p>En fase de definición el entrenamiento es intenso. Protege tus articulaciones y tejido conectivo.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Colágeno</span><span class="guide-tag" onclick="showCategory('salud')">Wellflex</span></div></div>
-        </div>
-    </div>
-    <div id="guide-salud" class="guide-panel">
-        <div class="guide-cards">
-            <div class="guide-card"><span class="guide-card-icon">🌿</span><h4>Adaptógenos</h4><p>Reduce el cortisol, mejora la respuesta al estrés y equilibra tus hormonas de forma natural.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Ashwagandha</span><span class="guide-tag" onclick="showCategory('salud')">NAC 100</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">💊</span><h4>Vitaminas & Minerales</h4><p>Cubre los micronutrientes esenciales que el cuerpo necesita para funcionar y rendir al máximo.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Multivitamínico</span><span class="guide-tag" onclick="showCategory('salud')">Vitamina D</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">💇</span><h4>Piel, Cabello & Uñas</h4><p>Suplementos que mejoran la apariencia desde adentro: colágeno, biotina y antioxidantes clave.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('salud')">Biotina</span><span class="guide-tag" onclick="showCategory('salud')">Colágeno</span></div></div>
-        </div>
-    </div>
-    <div id="guide-rendimiento" class="guide-panel">
-        <div class="guide-cards">
-            <div class="guide-card"><span class="guide-card-icon">⚡</span><h4>Fuerza Explosiva</h4><p>Maximiza tu potencia en cada sesión. La creatina es el estándar de oro para el rendimiento deportivo.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('creatinas')">Platinum MuscleTech</span><span class="guide-tag" onclick="showCategory('creatinas')">IMN 133</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">🔄</span><h4>Recuperación Acelerada</h4><p>Vuelve al entreno más rápido. La proteína de alta calidad y el magnesio acortan el tiempo de recuperación.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('proteinas')">NitroTech</span><span class="guide-tag" onclick="showCategory('salud')">Magnesium HA</span></div></div>
-            <div class="guide-card"><span class="guide-card-icon">🧘</span><h4>Combo Completo</h4><p>Proteína + creatina es la combinación más efectiva y probada para mejorar el rendimiento general.</p><div class="guide-products"><span class="guide-tag" onclick="showCategory('combos')">Ver Combos Elite</span></div></div>
-        </div>
-    </div>
-</section>
-
 <!-- ════════ SOBRE ADROOS ════════ -->
 <section class="about-section">
     <div class="about-inner">
@@ -4333,14 +4210,6 @@ function filterItems(cls, type, el) {
     document.querySelectorAll('.' + cls).forEach(item => {
         item.style.display = (type === 'all' || item.classList.contains(type)) ? 'flex' : 'none';
     });
-}
-
-/* ── GUIDE TABS ── */
-function switchGuide(id, el) {
-    document.querySelectorAll('.guide-tab').forEach(t => t.classList.remove('active'));
-    document.querySelectorAll('.guide-panel').forEach(p => p.classList.remove('active'));
-    el.classList.add('active');
-    document.getElementById('guide-' + id).classList.add('active');
 }
 
 /* ── CAROUSEL INFINITO ── */
