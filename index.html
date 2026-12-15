@@ -1901,13 +1901,47 @@
 }
         /* ════════ ASESOR DE OBJETIVO + CALCULADORAS ════════ */
         .boost-section {
-            padding: 20px 20px 70px;
-            background: var(--white);
+            position: relative;
+            padding: 80px 20px;
+            background: var(--black);
+            overflow: hidden;
+        }
+
+        .boost-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 12% 4%, rgba(184,148,42,0.16) 0%, transparent 55%),
+                radial-gradient(ellipse at 88% 96%, rgba(184,148,42,0.10) 0%, transparent 55%);
+            pointer-events: none;
+        }
+
+        .boost-section::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(184,148,42,0.055) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(184,148,42,0.055) 1px, transparent 1px);
+            background-size: 56px 56px;
+            -webkit-mask-image: radial-gradient(ellipse at center, #000 25%, transparent 78%);
+            mask-image: radial-gradient(ellipse at center, #000 25%, transparent 78%);
+            pointer-events: none;
         }
 
         .boost-inner {
+            position: relative;
+            z-index: 1;
             max-width: 1100px;
             margin: 0 auto;
+        }
+
+        .boost-section .section-title { color: #fff; }
+
+        .boost-section .section-sub {
+            color: rgba(255,255,255,0.55);
+            margin-bottom: 32px;
         }
 
         .goal-grid {
@@ -1921,25 +1955,26 @@
             position: relative;
             overflow: hidden;
             text-align: left;
-            background: var(--black);
-            border: 1px solid rgba(184,148,42,0.18);
-            border-radius: 18px;
+            background: rgba(255,255,255,0.035);
+            border: 1px solid rgba(184,148,42,0.2);
+            border-radius: 16px;
             padding: 20px 18px;
             cursor: pointer;
-            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
             font-family: 'Outfit', sans-serif;
         }
 
         .goal-btn:hover {
             transform: translateY(-3px);
-            border-color: rgba(184,148,42,0.5);
-            box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(184,148,42,0.55);
+            box-shadow: 0 14px 30px rgba(0,0,0,0.35);
         }
 
         .goal-btn.active {
             border-color: var(--gold);
-            box-shadow: var(--shadow-gold);
-            background: linear-gradient(160deg, #1c1c1c, #0d0d0d);
+            background: linear-gradient(160deg, #1f1a0f, #131313);
+            box-shadow: 0 0 0 1px rgba(184,148,42,0.22), 0 18px 40px rgba(0,0,0,0.4);
         }
 
         .goal-btn.active::after {
@@ -1972,11 +2007,12 @@
 
         .goal-result {
             display: none;
-            background: var(--surface);
-            border: 1px solid var(--gold-border);
-            border-radius: 22px;
+            background: #131313;
+            border: 1px solid rgba(184,148,42,0.28);
+            border-radius: 20px;
             padding: 24px;
-            margin-bottom: 34px;
+            margin-bottom: 28px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.35);
         }
 
         .goal-result.show { display: block; animation: fadeUp 0.4s ease; }
@@ -2003,12 +2039,12 @@
             font-family: 'Bebas Neue', sans-serif;
             font-size: 1.55rem;
             letter-spacing: 1.5px;
-            color: var(--black);
+            color: #fff;
             line-height: 1.1;
         }
 
         .goal-result-head p {
-            color: var(--text-muted);
+            color: rgba(255,255,255,0.5);
             font-size: 0.84rem;
             margin-top: 2px;
         }
@@ -2040,9 +2076,9 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            background: #ffffff;
-            border: 1px solid var(--surface-2);
-            border-radius: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.09);
+            border-radius: 14px;
             padding: 12px;
             min-width: 0;
         }
@@ -2052,7 +2088,7 @@
             height: 54px;
             object-fit: contain;
             border-radius: 10px;
-            background: var(--off-white);
+            background: #fff;
             flex-shrink: 0;
         }
 
@@ -2063,7 +2099,7 @@
             font-size: 0.8rem;
             font-weight: 600;
             line-height: 1.25;
-            color: var(--text);
+            color: #fff;
         }
 
         .goal-product-price {
@@ -2080,9 +2116,9 @@
             flex-shrink: 0;
             width: 32px;
             height: 32px;
-            border: none;
+            border: 1px solid rgba(255,255,255,0.12);
             border-radius: 50%;
-            background: var(--black);
+            background: rgba(255,255,255,0.08);
             color: var(--gold-bright);
             font-size: 1.15rem;
             line-height: 1;
@@ -2090,23 +2126,22 @@
             transition: 0.25s;
         }
 
-        .goal-add:hover { background: var(--gold); color: #000; transform: scale(1.08); }
+        .goal-add:hover { background: var(--gold); border-color: var(--gold); color: #000; transform: scale(1.08); }
 
         .goal-foot {
-            margin-top: 14px;
+            margin-top: 16px;
             font-size: 0.76rem;
-            color: var(--text-muted);
+            color: rgba(255,255,255,0.45);
         }
 
-        .goal-foot a { color: var(--gold); font-weight: 600; text-decoration: none; }
+        .goal-foot a { color: var(--gold-bright); font-weight: 600; text-decoration: none; }
         .goal-foot a:hover { text-decoration: underline; }
 
         /* Calculadoras */
         .calc-shell {
-            background:
-                radial-gradient(ellipse at 80% 0%, rgba(184,148,42,0.12) 0%, transparent 55%),
-                var(--black);
-            border-radius: 24px;
+            background: #0a0a0a;
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 22px;
             padding: 30px;
             color: #ffffff;
         }
@@ -2296,11 +2331,11 @@
         }
 
         @media (max-width: 600px) {
-            .boost-section { padding: 10px 16px 55px; }
+            .boost-section { padding: 55px 16px; }
             .goal-grid { gap: 10px; }
             .goal-btn { padding: 16px 14px; }
             .goal-name { font-size: 1.2rem; }
-            .goal-result { padding: 18px; }
+            .goal-result { padding: 18px; border-radius: 16px; }
             .goal-result-head h3 { font-size: 1.35rem; }
             .goal-tool-link { width: 100%; justify-content: center; }
             .calc-shell { padding: 22px 16px; border-radius: 18px; }
