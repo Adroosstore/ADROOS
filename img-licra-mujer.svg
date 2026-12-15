@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Licra deportiva mujer — foto próximamente">
+  <rect width="800" height="800" fill="#fafaf8"/>
+  <rect x="26" y="26" width="748" height="748" rx="28" fill="none" stroke="#e8e2d6" stroke-width="2"/>
+
+  <text x="400" y="112" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="26" letter-spacing="12" fill="#b8942a">ADROOS</text>
+  <line x1="352" y1="136" x2="448" y2="136" stroke="#d4af37" stroke-width="2" opacity="0.6"/>
+
+  <g fill="none" stroke="#b8942a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M298 236 H502 L512 404 L470 620 H424 L402 446 L398 446 L376 620 H330 L288 404 Z" fill="rgba(184,148,42,0.06)"/>
+    <path d="M306 288 H494" stroke-width="6"/>
+    <path d="M316 306 C 322 380, 318 460, 336 588" stroke-width="4" opacity="0.45"/>
+    <path d="M484 306 C 478 380, 482 460, 464 588" stroke-width="4" opacity="0.45"/>
+  </g>
+
+  <text x="400" y="700" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="23" letter-spacing="5" fill="#8a8578">FOTO PRÓXIMAMENTE</text>
+  <text x="400" y="738" text-anchor="middle" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="17" letter-spacing="1.5" fill="#b3ada0">Pídenos fotos reales por WhatsApp</text>
+</svg>
